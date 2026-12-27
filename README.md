@@ -62,3 +62,4 @@ Set the tablet pressure curve once, in the preferences, before painting anything
 Mypaint Portable packages the open source MyPaint project for Windows; MyPaint is developed by its own community and contributors. This page is an independent write up, not affiliated with or endorsed by the MyPaint project. Behaviour can differ between builds.
 
 <!-- m:c64b6244a3 -->
+
